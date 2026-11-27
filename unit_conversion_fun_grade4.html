@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fun with Units – Kilograms, Grams, Litres & Millilitres</title>
+<style>
+  :root { --ink:#24324a; --blue:#2878d0; --green:#198754; --orange:#f39a35; --pink:#ef6c91; --paper:#f4f8ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Trebuchet MS", Arial, sans-serif; color:var(--ink); background:linear-gradient(135deg,#eaf4ff,#fff7e8); }
+  header { text-align:center; padding:30px 16px 22px; background:#fff; border-bottom:4px solid #dceaff; }
+  h1 { margin:0 0 8px; color:#185ca5; font-size:clamp(1.8rem,5vw,2.7rem); }
+  header p { margin:0; font-size:1.08rem; }
+  main { max-width:1000px; margin:auto; padding:20px 15px 50px; }
+  .tabs { display:flex; gap:9px; flex-wrap:wrap; justify-content:center; margin:8px 0 20px; }
+  button, .tab { border:0; border-radius:14px; padding:11px 16px; font-weight:700; font-size:1rem; cursor:pointer; background:#e4efff; color:#174d86; }
+  button:hover,.tab:hover { filter:brightness(.96); transform:translateY(-1px); }
+  .tab.active { background:var(--blue); color:white; }
+  .panel { display:none; background:white; border-radius:22px; padding:22px; box-shadow:0 8px 24px #23466b16; margin-bottom:18px; }
+  .panel.active { display:block; }
+  h2 { margin-top:0; color:#185ca5; }
+  h3 { margin-bottom:8px; }
+  .rule { background:#fff5d9; border-left:6px solid var(--orange); padding:14px 16px; border-radius:12px; margin:15px 0; font-size:1.12rem; }
+  .visual { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:12px; margin:22px 0; }
+  .tile { min-width:145px; text-align:center; border-radius:18px; padding:18px 14px; background:#edf5ff; border:2px solid #c9e0ff; }
+  .tile .emoji { font-size:2.5rem; display:block; }
+  .tile strong { display:block; font-size:1.55rem; margin-top:5px; }
+  .arrow { font-size:2rem; color:var(--orange); font-weight:bold; }
+  .controls { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin:14px 0; }
+  input, select { font:inherit; padding:11px 12px; border:2px solid #cbd9eb; border-radius:10px; width:130px; }
+  .primary { background:var(--green); color:white; }
+  .secondary { background:#fff0dc; color:#89500c; }
+  .answer { min-height:32px; font-weight:700; margin-top:12px; font-size:1.08rem; }
+  .good { color:#16834e; } .try { color:#bd5a24; }
+  .practice-card { background:#f7faff; border:1px solid #dce9fa; border-radius:16px; padding:15px; margin:12px 0; }
+  .question { font-size:1.15rem; font-weight:700; }
+  .small { color:#52657e; font-size:.95rem; }
+  .progress { height:12px; background:#e8edf5; border-radius:20px; overflow:hidden; margin:12px 0; }
+  .bar { height:100%; width:0%; background:linear-gradient(90deg,#2da66c,#8bd45d); transition:width .3s; }
+  footer { text-align:center; padding:10px; color:#61718a; }
+  @media(max-width:560px){ .panel{padding:17px;} .tile{min-width:125px;} }
+</style>
+</head>
+<body>
+<header>
+  <h1>🌟 Fun with Units! 🌟</h1>
+  <p>Let’s learn how to change kilograms, grams, litres and millilitres.</p>
+</header>
+<main>
+  <nav class="tabs" aria-label="Learning sections">
+    <button class="tab active" data-tab="learn">📘 Learn</button>
+    <button class="tab" data-tab="kg">⚖️ Kilograms & Grams</button>
+    <button class="tab" data-tab="litre">💧 Litres & Millilitres</button>
+    <button class="tab" data-tab="practice">✏️ Practice</button>
+  </nav>
+
+  <section id="learn" class="panel active">
+    <h2>What is a unit?</h2>
+    <p>We use units to measure things. We measure the <b>weight (mass)</b> of a school bag or a watermelon, and the <b>capacity</b> of a bottle or a jug.</p>
+    <div class="visual">
+      <div class="tile"><span class="emoji">🍉</span><strong>Mass</strong><span>How heavy?</span></div>
+      <div class="tile"><span class="emoji">🧴</span><strong>Capacity</strong><span>How much can it hold?</span></div>
+    </div>
+    <div class="rule"><b>Remember these two magic facts:</b><br>1 kilogram (kg) = 1,000 grams (g)<br>1 litre (L) = 1,000 millilitres (mL)</div>
+    <p>When we change a <b>bigger unit to a smaller unit</b>, we multiply by 1,000.</p>
+    <p>When we change a <b>smaller unit to a bigger unit</b>, we divide by 1,000.</p>
+  </section>
+
+  <section id="kg" class="panel">
+    <h2>⚖️ Kilograms and grams</h2>
+    <p>A kilogram is used for heavier things. A gram is useful for lighter things.</p>
+    <div class="visual">
+      <div class="tile"><span class="emoji">🍚</span><strong>1 kg</strong><span>of rice</span></div>
+      <div class="arrow">=</div>
+      <div class="tile"><span class="emoji">⚖️</span><strong>1,000 g</strong><span>of rice</span></div>
+    </div>
+    <div class="rule"><b>Example 1: Convert 3 kg into grams.</b><br>3 × 1,000 = <b>3,000 g</b></div>
+    <div class="rule"><b>Example 2: Convert 2,000 g into kilograms.</b><br>2,000 ÷ 1,000 = <b>2 kg</b></div>
+    <h3>Try the converter</h3>
+    <div class="controls">
+      <input id="kgValue" type="number" min="0" step="any" value="2" aria-label="Enter amount">
+      <select id="kgDirection"><option value="kg-g">kg → g</option><option value="g-kg">g → kg</option></select>
+      <button class="primary" onclick="convert('kg')">Convert</button>
+    </div>
+    <div id="kgResult" class="answer" aria-live="polite">2 kg = 2,000 g</div>
+  </section>
+
+  <section id="litre" class="panel">
+    <h2>💧 Litres and millilitres</h2>
+    <p>A litre is used for larger amounts of liquid. A millilitre is used for smaller amounts.</p>
+    <div class="visual">
+      <div class="tile"><span class="emoji">🥛</span><strong>1 L</strong><span>of milk</span></div>
+      <div class="arrow">=</div>
+      <div class="tile"><span class="emoji">💧</span><strong>1,000 mL</strong><span>of milk</span></div>
+    </div>
+    <div class="rule"><b>Example 1: Convert 4 L into mL.</b><br>4 × 1,000 = <b>4,000 mL</b></div>
+    <div class="rule"><b>Example 2: Convert 3,000 mL into litres.</b><br>3,000 ÷ 1,000 = <b>3 L</b></div>
+    <h3>Try the converter</h3>
+    <div class="controls">
+      <input id="litreValue" type="number" min="0" step="any" value="1.5" aria-label="Enter amount">
+      <select id="litreDirection"><option value="L-mL">L → mL</option><option value="mL-L">mL → L</option></select>
+      <button class="primary" onclick="convert('litre')">Convert</button>
+    </div>
+    <div id="litreResult" class="answer" aria-live="polite">1.5 L = 1,500 mL</div>
+  </section>
+
+  <section id="practice" class="panel">
+    <h2>✏️ Practice time!</h2>
+    <p>Read each question. Type your answer and press <b>Check</b>. You can try again if needed.</p>
+    <div class="progress"><div id="progressBar" class="bar"></div></div>
+    <p id="scoreText" class="small">Score: 0 out of 6</p>
+    <div id="questions"></div>
+    <button class="secondary" onclick="resetPractice()">🔄 Start again</button>
+  </section>
+</main>
+<footer>Keep practising — you are a Unit Conversion Star! ⭐</footer>
+<script>
+const tabs = document.querySelectorAll('.tab');
+tabs.forEach(btn => btn.addEventListener('click', () => {
+  tabs.forEach(b => b.classList.toggle('active', b === btn));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === btn.dataset.tab));
+}));
+
+function nice(n) {
+  return Number(n.toFixed(4)).toLocaleString('en-IN', {maximumFractionDigits:4});
+}
+function convert(kind) {
+  const value = Number(document.getElementById(kind+'Value').value);
+  const direction = document.getElementById(kind+'Direction').value;
+  const output = document.getElementById(kind+'Result');
+  if (!Number.isFinite(value) || value < 0 || document.getElementById(kind+'Value').value === '') {
+    output.textContent = 'Please enter a number that is zero or greater.';
+    output.className = 'answer try'; return;
+  }
+  let result, from, to;
+  if (direction === 'kg-g') { result=value*1000; from='kg'; to='g'; }
+  else if (direction === 'g-kg') { result=value/1000; from='g'; to='kg'; }
+  else if (direction === 'L-mL') { result=value*1000; from='L'; to='mL'; }
+  else { result=value/1000; from='mL'; to='L'; }
+  output.textContent = `${nice(value)} ${from} = ${nice(result)} ${to}`;
+  output.className = 'answer good';
+}
+
+const quiz = [
+  {q:'Change 5 kg into grams.', a:5000, unit:'g', hint:'Multiply 5 by 1,000.'},
+  {q:'Change 3,000 g into kilograms.', a:3, unit:'kg', hint:'Divide 3,000 by 1,000.'},
+  {q:'Change 2 L into millilitres.', a:2000, unit:'mL', hint:'Multiply 2 by 1,000.'},
+  {q:'Change 4,000 mL into litres.', a:4, unit:'L', hint:'Divide 4,000 by 1,000.'},
+  {q:'A bag weighs 2 kg. How many grams does it weigh?', a:2000, unit:'g', hint:'1 kg = 1,000 g.'},
+  {q:'A bottle holds 500 mL. How many millilitres do 2 such bottles hold?', a:1000, unit:'mL', hint:'Add 500 + 500.'}
+];
+let completed = new Set();
+function renderQuiz() {
+  const holder=document.getElementById('questions');
+  holder.innerHTML='';
+  quiz.forEach((item,i)=>{
+    const card=document.createElement('div'); card.className='practice-card';
+    card.innerHTML=`<div class="question">${i+1}. ${item.q}</div>
+      <div class="controls"><input type="number" min="0" step="any" id="ans${i}" placeholder="Your answer" aria-label="Answer to question ${i+1}">
+      <span><b>${item.unit}</b></span><button class="primary" id="check${i}">Check</button></div>
+      <div class="answer" id="feedback${i}" aria-live="polite"></div>`;
+    holder.appendChild(card);
+    document.getElementById('check'+i).addEventListener('click',()=>checkAnswer(i));
+  });
+  updateScore();
+}
+function checkAnswer(i) {
+  const field=document.getElementById('ans'+i);
+  const feedback=document.getElementById('feedback'+i);
+  if(field.value===''){feedback.textContent='Type your answer first.';feedback.className='answer try';return;}
+  const given=Number(field.value), correct=quiz[i].a;
+  if(Math.abs(given-correct)<0.000001) {
+    feedback.textContent='🎉 Correct! Well done!';
+    feedback.className='answer good'; completed.add(i);
+  } else {
+    feedback.textContent='Not quite. Hint: '+quiz[i].hint;
+    feedback.className='answer try';
+  }
+  updateScore();
+}
+function updateScore() {
+  document.getElementById('scoreText').textContent=`Score: ${completed.size} out of ${quiz.length}`;
+  document.getElementById('progressBar').style.width=(completed.size/quiz.length*100)+'%';
+}
+function resetPractice(){completed.clear();renderQuiz();}
+renderQuiz();
+</script>
+</body>
+</html>
